@@ -1,8 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80">
-  <title>merminal</title>
-  <path fill="#a6213e" d="M22 4h36l19 23-6 33-31 18L9 60 3 27Z"/>
-  <path fill="#d83b7f" d="M3 27 22 4h36l19 23-37-12Z"/>
-  <path fill="#7b181c" d="M9 60 3 27l15 28 22 23Z"/>
-  <path fill="#d12961" d="m71 60 6-33-15 28-22 23Z"/>
-  <path d="M24 28l13 12-13 12M40 52h16" fill="none" stroke="white" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" stroke-linecap="round" stroke-linejoin="round">
+  <title>merminal — A diagram flowing into a terminal prompt</title>
+  <rect fill="#2D3554" x="4" y="12" width="92" height="76" rx="10"/>
+  <path stroke="#8591B7" stroke-width="3" fill="none" d="M7 31H94"/>
+  <ellipse fill="#EE435B" cx="15" cy="22" rx="3" ry="3"/>
+  <ellipse fill="#FFBB38" cx="25" cy="22" rx="3" ry="3"/>
+  <ellipse fill="#13B7A6" cx="35" cy="22" rx="3" ry="3"/>
+  <path stroke="#52E6BB" stroke-width="5" fill="none" d="M17 43 30 55 17 67M41 55H55V43H76M55 55V71H76"/>
+  <rect fill="#88F7D9" x="70" y="38" width="14" height="11" rx="3"/>
+  <rect fill="#88F7D9" x="70" y="66" width="14" height="11" rx="3"/>
 </svg>
